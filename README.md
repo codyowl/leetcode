@@ -204,6 +204,11 @@
   Algorithm : linear traversal<br>
   Pattern :  converting linked list to plain array<br>
   [solution](https://github.com/codyowl/leetcode/blob/master/234_palindrome_linked_list.py)<br>
+
+- [242 valid anagram](https://leetcode.com/problems/valid-anagram/description/)<br>
+  Problem category : String<br>
+  Algorithm : Sorting<br>
+  Pattern : canonical representation<br>
   
 
 ## Weekly contest - 145:
