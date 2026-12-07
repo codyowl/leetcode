@@ -209,7 +209,12 @@
   Problem category : String<br>
   Algorithm : Sorting<br>
   Pattern : canonical representation<br>
-  
+
+- [257 binary tree path](https://leetcode.com/problems/binary-tree-paths/description/)<br>
+  Problem category : Binary tree<br>
+  Algorithm : Depth first search<br>
+  Pattern : root to leaft path tracking<br>
+  [solution](https://github.com/codyowl/leetcode/blob/master/257_binary_tree_paths.py)  
 
 ## Weekly contest - 145:
 - [Relative Sort Array](https://leetcode.com/contest/weekly-contest-145/problems/relative-sort-array/):
