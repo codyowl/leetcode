@@ -222,6 +222,11 @@
   Pattern : extract and remove digits<br>
   [solution](https://github.com/codyowl/leetcode/blob/master/258_add_digits.py)
 
+- [263 ugly number](https://leetcode.com/problems/ugly-number/)<br>
+  Problem category : math<br>
+  Algorithm : repeated prime factor division<br>
+  Pattern : Reduce input to a base<br>
+  [solution](https://github.com/codyowl/leetcode/blob/master/263_ugly_number.py)
 ## Weekly contest - 145:
 - [Relative Sort Array](https://leetcode.com/contest/weekly-contest-145/problems/relative-sort-array/):
   [solution](https://github.com/codyowl/leetcode/blob/master/relative_sort_array.py)   
