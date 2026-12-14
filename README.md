@@ -214,7 +214,13 @@
   Problem category : Binary tree<br>
   Algorithm : Depth first search<br>
   Pattern : root to leaft path tracking<br>
-  [solution](https://github.com/codyowl/leetcode/blob/master/257_binary_tree_paths.py)  
+  [solution](https://github.com/codyowl/leetcode/blob/master/257_binary_tree_paths.py)
+
+- [258 add digits](https://leetcode.com/problems/add-digits/)<br>
+  Problem category : math<br>
+  Algorithm : repeated summation<br>
+  Pattern : extract and remove digits<br>
+  [solution](https://github.com/codyowl/leetcode/blob/master/258_add_digits.py)
 
 ## Weekly contest - 145:
 - [Relative Sort Array](https://leetcode.com/contest/weekly-contest-145/problems/relative-sort-array/):
